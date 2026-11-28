@@ -139,7 +139,7 @@
 <main>
   <header class="page-head">
     <h1>Najimi プライバシーポリシー / Privacy Policy</h1>
-    <p class="updated">最終更新日 / Last updated: 2026-11-28</p>
+    <p class="updated">最終更新日 / Last updated: 2026-11-29</p>
   </header>
 
   <div class="lang-switch">
@@ -161,6 +161,7 @@
     <ul>
       <li><strong>お店の情報</strong>:店名、ジャンル、エリア、都道府県、Googleマップのお店を示すID(place_id)、Googleマップから共有されたURL</li>
       <li><strong>お店を記録したときの現在地</strong>:「今いるお店を記録」を使い、位置情報の利用を許可した場合のみ(おおよその位置)</li>
+      <li><strong>タイムラインから取り込んだ情報</strong>(Android のみ):利用者が選んだ Google マップのタイムラインのファイル(Timeline.json)のうち、「行った店」として選んだ場所の place_id、訪問日、滞在時間、位置(タイムラインに記録された利用者自身の位置)。ファイルは端末内で読むだけで、ファイル自体のコピーはアプリ内に残しません</li>
       <li><strong>記録・評価</strong>:訪問日、印象、メモ、食べた料理のタグ、評価の区分、比べた結果、獲得したバッジ</li>
       <li><strong>写真</strong>:利用者が端末の写真から選んだもの。縮小した複製をアプリ内に保存します</li>
       <li><strong>設定</strong>:テーマ、通知のオン/オフ、共有画像に載せるニックネーム、最後に書き出した日時など</li>
@@ -175,12 +176,14 @@
 
     <h3>2.1 お店の検索(Google Places API / Google Maps Platform)</h3>
     <p>
-      お店の名前を入力して候補を出すとき、またGoogleマップから共有されたURLをお店のIDに変換するときに、Google LLC が提供する Google Maps Platform の API を呼び出します。このとき、以下の情報がGoogleへ送信されます。
+      お店の名前を入力して候補を出すとき、Googleマップから共有されたURLをお店のIDに変換するとき、タイムラインから取り込んだお店の店名を取得するとき、およびタイムラインの候補が飲食店かどうかを確かめるときに、Google LLC が提供する Google Maps Platform の API を呼び出します。このとき、以下の情報がGoogleへ送信されます。
     </p>
     <ul>
       <li>検索欄に入力した文字</li>
       <li>Googleマップから共有されたURL</li>
       <li>おおよその現在地(「今いるお店を記録」で位置情報を許可した場合のみ。近くのお店を優先して表示するため)</li>
+      <li>タイムラインから「行った店」として選んだお店のID(place_id。店名を取得するため)</li>
+      <li>タイムラインの候補の場所の周辺の範囲(座標)。取り込みの画面で「飲食店だけに絞る」をオンにした場合のみ。初期状態はオフです。訪問日時やファイルそのものは送信しません</li>
       <li>本アプリを識別する情報(パッケージ名・署名証明書の指紋)および通信に伴うIPアドレス等</li>
     </ul>
     <p>
@@ -274,6 +277,7 @@
     <ul>
       <li><strong>Restaurant information</strong>: name, genre, area, prefecture, the Google Maps place ID (place_id), and the URL shared from Google Maps</li>
       <li><strong>Your location when recording a restaurant</strong>: only when you use "Record the restaurant I'm at" and allow location access (approximate location)</li>
+      <li><strong>Information imported from your Timeline</strong> (Android only): from the Google Maps Timeline file (Timeline.json) you pick, the place ID, visit dates, length of stay, and location (your own location as recorded in your Timeline) of the places you choose as "I went there". The file is only read on your device, and no copy of the file itself is kept in the App</li>
       <li><strong>Records and ratings</strong>: visit dates, impressions, notes, dish tags, rating tiers, comparison results, and earned badges</li>
       <li><strong>Photos</strong>: photos you pick from your device. A reduced-size copy is stored inside the App</li>
       <li><strong>Settings</strong>: theme, notification on/off, the nickname shown on share images, when you last exported, etc.</li>
@@ -288,12 +292,14 @@
 
     <h3>2.1 Restaurant Search (Google Places API / Google Maps Platform)</h3>
     <p>
-      When you type a restaurant name to get suggestions, or when a URL shared from Google Maps is converted to a place ID, the App calls Google Maps Platform APIs provided by Google LLC. The following information is sent to Google:
+      When you type a restaurant name to get suggestions, when a URL shared from Google Maps is converted to a place ID, when the names of restaurants imported from your Timeline are fetched, and when Timeline candidates are checked for being restaurants, the App calls Google Maps Platform APIs provided by Google LLC. The following information is sent to Google:
     </p>
     <ul>
       <li>The text you type in the search field</li>
       <li>The URL shared from Google Maps</li>
       <li>Your approximate location (only when you allow location access for "Record the restaurant I'm at", to prioritize nearby restaurants)</li>
+      <li>The place IDs of the restaurants you chose as "I went there" from your Timeline (to fetch their names)</li>
+      <li>The area (coordinates) around each Timeline candidate, only when you turn on "Restaurants only" on the import screen. It is off by default. Visit dates and times and the file itself are never sent</li>
       <li>Information identifying the App (package name and signing certificate fingerprint), and your IP address and other data inherent to the connection</li>
     </ul>
     <p>
