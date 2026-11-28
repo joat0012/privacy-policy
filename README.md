@@ -4,6 +4,7 @@ Privacy policies for apps developed by [joat0012](https://github.com/joat0012), 
 
 Each app has its own subfolder:
 
+- [`najimi/`](najimi/) — Najimi
 - [`qino/`](qino/) — Qino
 - [`rove/`](rove/) — Rove
 - [`spirit-level/`](spirit-level/) — Spirit Level
@@ -15,6 +16,7 @@ Each app has its own subfolder:
 GitHub Pages is served from the `main` branch, root folder (`/`).
 
 - Site root: `https://joat0012.github.io/privacy-policy/`
+- Najimi: `https://joat0012.github.io/privacy-policy/najimi/`
 - Qino: `https://joat0012.github.io/privacy-policy/qino/`
 - Rove: `https://joat0012.github.io/privacy-policy/rove/`
 - Spirit Level: `https://joat0012.github.io/privacy-policy/spirit-level/`
