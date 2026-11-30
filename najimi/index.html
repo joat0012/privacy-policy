@@ -139,7 +139,7 @@
 <main>
   <header class="page-head">
     <h1>Najimi プライバシーポリシー / Privacy Policy</h1>
-    <p class="updated">最終更新日 / Last updated: 2026-11-29</p>
+    <p class="updated">最終更新日 / Last updated: 2026-11-30</p>
   </header>
 
   <div class="lang-switch">
@@ -151,6 +151,7 @@
     <p>
       本ページは、アプリ「Najimi - 行きつけの店の記録帳」(以下「本アプリ」)における個人情報・利用者情報の取り扱いについて説明するものです。
       本アプリは、開発者(GitHubアカウント: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>、以下「開発者」)が個人で開発・提供しています。
+      本アプリの利用条件は「<a href="terms/">利用規約</a>」をご覧ください。
     </p>
 
     <h2>1. 本アプリが端末内に保存する情報</h2>
@@ -159,8 +160,8 @@
       アカウント登録・ログイン機能はなく、開発者はサーバーを運営していません。利用者が入力・記録した以下の情報は、<strong>端末内(アプリ内のデータベースおよびファイル)にのみ保存</strong>され、開発者へ送信されることはありません。
     </p>
     <ul>
-      <li><strong>お店の情報</strong>:店名、ジャンル、エリア、都道府県、Googleマップのお店を示すID(place_id)、Googleマップから共有されたURL</li>
-      <li><strong>お店を記録したときの現在地</strong>:「今いるお店を記録」を使い、位置情報の利用を許可した場合のみ(おおよその位置)</li>
+      <li><strong>お店の情報</strong>:店名、ジャンル、都道府県、Googleマップのお店を示すID(place_id)、Googleマップから共有されたURL。店名は利用者が入力したもの、または利用者がGoogleマップから共有したテキストに含まれるものです(以前のバージョンで入力した「エリア」が残っている場合も、端末内にのみ保存されます)</li>
+      <li><strong>お店を記録したときの現在地</strong>:「お店を入力して記録」を使い、位置情報の利用を許可した場合のみ(おおよその位置)</li>
       <li><strong>タイムラインから取り込んだ情報</strong>(Android のみ):利用者が選んだ Google マップのタイムラインのファイル(Timeline.json)のうち、「行った店」として選んだ場所の place_id、訪問日、滞在時間、位置(タイムラインに記録された利用者自身の位置)。ファイルは端末内で読むだけで、ファイル自体のコピーはアプリ内に残しません</li>
       <li><strong>記録・評価</strong>:訪問日、印象、メモ、食べた料理のタグ、評価の区分、比べた結果、獲得したバッジ</li>
       <li><strong>写真</strong>:利用者が端末の写真から選んだもの。縮小した複製をアプリ内に保存します</li>
@@ -168,30 +169,35 @@
     </ul>
     <p>
       本アプリは、氏名・メールアドレス・電話番号・連絡先など、利用者を直接特定する情報を取得しません。
-      Googleの地図データ(座標・住所・写真・口コミなど)も保存しません。
+      また、Google Maps Platform の API から店名・住所・座標・写真・口コミなどの地図データを取得して保存することはありません(保存するのは、お店を示すID(place_id)だけです)。
     </p>
 
     <h2>2. 外部サービスとの通信</h2>
     <p>本アプリは、以下の目的に限ってインターネット通信を行います。</p>
 
-    <h3>2.1 お店の検索(Google Places API / Google Maps Platform)</h3>
-    <p>
-      お店の名前を入力して候補を出すとき、Googleマップから共有されたURLをお店のIDに変換するとき、タイムラインから取り込んだお店の店名を取得するとき、およびタイムラインの候補が飲食店かどうかを確かめるときに、Google LLC が提供する Google Maps Platform の API を呼び出します。このとき、以下の情報がGoogleへ送信されます。
-    </p>
+    <h3>2.1 Google Maps Platform(Google LLC)</h3>
+    <p>本アプリは、以下の場合に Google LLC が提供する Google Maps Platform のサービスを利用します。</p>
     <ul>
-      <li>検索欄に入力した文字</li>
-      <li>Googleマップから共有されたURL</li>
-      <li>おおよその現在地(「今いるお店を記録」で位置情報を許可した場合のみ。近くのお店を優先して表示するため)</li>
-      <li>タイムラインから「行った店」として選んだお店のID(place_id。店名を取得するため)</li>
-      <li>タイムラインの候補の場所の周辺の範囲(座標)。取り込みの画面で「飲食店だけに絞る」をオンにした場合のみ。初期状態はオフです。訪問日時やファイルそのものは送信しません</li>
-      <li>本アプリを識別する情報(パッケージ名・署名証明書の指紋)および通信に伴うIPアドレス等</li>
+      <li><strong>Googleマップから共有されたお店の特定</strong>:共有されたURLをお店のID(place_id)に変換するため、そのURLをGoogleへ送信します</li>
+      <li><strong>タイムラインの候補の地図表示</strong>(Android のみ):取り込みの画面で候補の場所を地図(Google Maps SDK for Android)に表示するため、地図を表示する範囲(候補の場所の周辺)がGoogleへ送信されます</li>
+      <li><strong>タイムラインの候補が飲食店かどうかの確認</strong>(Android のみ):取り込みの画面で「飲食店だけに絞る」をオンにした場合のみ、候補の場所の周辺の範囲(座標)を送信します。初期状態はオフです</li>
     </ul>
     <p>
-      送信された情報は Google のプライバシーポリシー(<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>)に従って取り扱われます。
-      記録した内容(評価・メモ・写真など)がGoogleへ送信されることはありません。
+      いずれの場合も、訪問日時やタイムラインのファイルそのもの、記録した内容(評価・メモ・写真など)は送信しません。このほか、本アプリを識別する情報(パッケージ名・署名証明書の指紋)および通信に伴うIPアドレス等が送信されます。
     </p>
 
-    <h3>2.2 広告(Google AdMob)</h3>
+    <h3>2.2 都道府県の判定(Androidの住所変換機能)</h3>
+    <p>
+      「お店を入力して記録」で位置情報を許可した場合の現在地、およびタイムラインから「行った店」として取り込んだ場所の位置から、都道府県の初期値を決めるために、Android に標準で備わっている住所変換機能(Geocoder)を使います。
+      この機能は端末の Google Play 開発者サービスを通じて処理されるため、<strong>位置(座標)がGoogleへ送信される場合があります</strong>。本アプリが保存するのは、変換結果の都道府県だけです。
+    </p>
+
+    <p>
+      2.1・2.2 で送信された情報は、Google のプライバシーポリシー(<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>)に従って取り扱われます。
+      本アプリの地図表示などの Google マップの機能の利用には、Google 利用規約(<a href="https://policies.google.com/terms" target="_blank" rel="noopener">https://policies.google.com/terms</a>)および Google マップ/Google Earth 追加利用規約(<a href="https://maps.google.com/help/terms_maps.html" target="_blank" rel="noopener">https://maps.google.com/help/terms_maps.html</a>)が適用されます。
+    </p>
+
+    <h3>2.3 広告(Google AdMob)</h3>
     <p>
       本アプリは、無料で提供するために Google LLC の広告配信サービス「Google AdMob」を利用し、ランキング等のリストの途中とマイページの下部に広告を表示します(お店の記録・評価・比較の画面と共有画像には広告を表示しません)。
       AdMob は、広告の配信・効果測定・不正防止のために、<strong>広告ID</strong>、端末やアプリの情報、IPアドレス、広告の表示・タップの状況などを取得し、利用者の興味に応じた広告を表示することがあります。
@@ -202,7 +208,7 @@
     </p>
     <p>本アプリは、アクセス解析(アナリティクス)SDK・クラッシュレポートSDKを組み込んでいません。</p>
 
-    <h3>2.3 有料プランの購入(Google Play)</h3>
+    <h3>2.4 有料プランの購入(Google Play)</h3>
     <p>
       有料プランを提供する場合、購入・決済は Google Play の課金システムを通じて行われ、開発者がクレジットカード等の支払い情報を受け取ることはありません。本アプリは、購入の有無を確認するために Google Play と通信します。
     </p>
@@ -212,9 +218,9 @@
       以下の機能は、利用者が操作したときにだけ情報を端末の外へ出します。送信先・保存先は利用者が選んだアプリや場所に限られ、開発者がその内容を受け取ることはありません。
     </p>
     <ul>
-      <li><strong>共有画像(番付・称号カード・バッジカード)</strong>:店名・ジャンル・点数のほか、設定によりエリアやニックネームを載せた画像を、Androidの共有機能で利用者が選んだアプリ(SNS等)へ渡します。エリアは場所が分かる情報のため、称号カードでは初期状態で載せません。</li>
-      <li><strong>バックアップの書き出し</strong>:記録と写真をまとめたファイル(ZIP)を、利用者が選んだ保存先や共有先へ書き出します。</li>
-      <li><strong>Googleマップで開く</strong>:お店の詳細から、お店のIDや共有URLを使ってGoogleマップを開きます。</li>
+      <li><strong>共有画像(なじみの店・称号カード・バッジカード)</strong>:店名・ジャンル・点数のほか、設定によりニックネームを載せた画像を、Androidの共有機能で利用者が選んだアプリ(SNS等)へ渡します。都道府県別のなじみの店の画像では、見出しに都道府県が入ります。</li>
+      <li><strong>バックアップ・CSVの書き出し</strong>:記録と写真をまとめたファイル(ZIP)や、お店の一覧(CSV)を、利用者が選んだ保存先や共有先へ書き出します。</li>
+      <li><strong>Googleマップで開く</strong>:お店の詳細やタイムラインの候補から、お店のIDや共有URLを使ってGoogleマップを開きます。</li>
     </ul>
     <p>共有・書き出し後のデータの取り扱いは、共有先・保存先のアプリやサービスの規約・プライバシーポリシーに従います。</p>
 
@@ -229,9 +235,9 @@
         <tr><th>権限</th><th>用途</th></tr>
       </thead>
       <tbody>
-        <tr><td>INTERNET</td><td>お店の検索(Google Places API)、広告の表示、購入の確認</td></tr>
-        <tr><td>ACCESS_COARSE_LOCATION</td><td>「今いるお店を記録」で、近くのお店を候補に出すため(おおよその位置のみ。この機能を使うときだけ許可を求めます)</td></tr>
-        <tr><td>POST_NOTIFICATIONS</td><td>「あとで評価」したお店の評価をうながすお知らせなどの表示</td></tr>
+        <tr><td>INTERNET</td><td>共有されたお店の特定・タイムラインの候補の地図表示(Google Maps Platform)、都道府県の判定、広告の表示、購入の確認</td></tr>
+        <tr><td>ACCESS_COARSE_LOCATION</td><td>「お店を入力して記録」で、近くで記録したお店を出し、都道府県の初期値を決めるため(おおよその位置のみ。この機能を使うときだけ許可を求めます)</td></tr>
+        <tr><td>POST_NOTIFICATIONS</td><td>「あとで評価」したお店の評価をうながすお知らせ、称号が下がる前のお知らせの表示</td></tr>
         <tr><td>RECEIVE_BOOT_COMPLETED</td><td>端末を再起動した後もお知らせの予定を保つため</td></tr>
         <tr><td>AD_ID</td><td>広告(Google AdMob)の配信のため(広告SDKが追加します)</td></tr>
       </tbody>
@@ -267,6 +273,7 @@
     <p>
       This page explains how the app "Najimi" (the "App") handles personal information and user data.
       The App is developed and provided by an individual developer (GitHub account: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>, the "Developer").
+      For the conditions of use, see the <a href="terms/">Terms of Use</a>.
     </p>
 
     <h2>1. Information Stored on Your Device</h2>
@@ -275,8 +282,8 @@
       It has no account or sign-in, and the Developer runs no server. The following information you enter or record is stored <strong>only on your device</strong> (in the App's database and files) and is never sent to the Developer.
     </p>
     <ul>
-      <li><strong>Restaurant information</strong>: name, genre, area, prefecture, the Google Maps place ID (place_id), and the URL shared from Google Maps</li>
-      <li><strong>Your location when recording a restaurant</strong>: only when you use "Record the restaurant I'm at" and allow location access (approximate location)</li>
+      <li><strong>Restaurant information</strong>: name, genre, prefecture, the Google Maps place ID (place_id), and the URL shared from Google Maps. The name is either typed by you or taken from the text you shared from Google Maps (any "area" entered in an earlier version is also kept only on your device)</li>
+      <li><strong>Your location when recording a restaurant</strong>: only when you use "Enter a restaurant" and allow location access (approximate location)</li>
       <li><strong>Information imported from your Timeline</strong> (Android only): from the Google Maps Timeline file (Timeline.json) you pick, the place ID, visit dates, length of stay, and location (your own location as recorded in your Timeline) of the places you choose as "I went there". The file is only read on your device, and no copy of the file itself is kept in the App</li>
       <li><strong>Records and ratings</strong>: visit dates, impressions, notes, dish tags, rating tiers, comparison results, and earned badges</li>
       <li><strong>Photos</strong>: photos you pick from your device. A reduced-size copy is stored inside the App</li>
@@ -284,30 +291,35 @@
     </ul>
     <p>
       The App does not collect information that directly identifies you, such as your name, email address, phone number, or contacts.
-      It does not store Google map data (coordinates, addresses, photos, reviews, etc.).
+      It does not fetch or store map data such as names, addresses, coordinates, photos or reviews from Google Maps Platform APIs (the only thing it stores is the place ID).
     </p>
 
     <h2>2. Communication with External Services</h2>
     <p>The App connects to the internet only for the following purposes.</p>
 
-    <h3>2.1 Restaurant Search (Google Places API / Google Maps Platform)</h3>
-    <p>
-      When you type a restaurant name to get suggestions, when a URL shared from Google Maps is converted to a place ID, when the names of restaurants imported from your Timeline are fetched, and when Timeline candidates are checked for being restaurants, the App calls Google Maps Platform APIs provided by Google LLC. The following information is sent to Google:
-    </p>
+    <h3>2.1 Google Maps Platform (Google LLC)</h3>
+    <p>The App uses Google Maps Platform services provided by Google LLC in the following cases.</p>
     <ul>
-      <li>The text you type in the search field</li>
-      <li>The URL shared from Google Maps</li>
-      <li>Your approximate location (only when you allow location access for "Record the restaurant I'm at", to prioritize nearby restaurants)</li>
-      <li>The place IDs of the restaurants you chose as "I went there" from your Timeline (to fetch their names)</li>
-      <li>The area (coordinates) around each Timeline candidate, only when you turn on "Restaurants only" on the import screen. It is off by default. Visit dates and times and the file itself are never sent</li>
-      <li>Information identifying the App (package name and signing certificate fingerprint), and your IP address and other data inherent to the connection</li>
+      <li><strong>Identifying a restaurant shared from Google Maps</strong>: the shared URL is sent to Google to convert it to a place ID</li>
+      <li><strong>Showing Timeline candidates on a map</strong> (Android only): to show each candidate on a map (Google Maps SDK for Android) on the import screen, the area shown on the map (around the candidate) is sent to Google</li>
+      <li><strong>Checking whether Timeline candidates are restaurants</strong> (Android only): only when you turn on "Restaurants only" on the import screen, the area (coordinates) around each candidate is sent. It is off by default</li>
     </ul>
     <p>
-      This information is handled under Google's Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>).
-      Your records (ratings, notes, photos, etc.) are never sent to Google.
+      In none of these cases are visit dates and times, the Timeline file itself, or your records (ratings, notes, photos, etc.) sent. Information identifying the App (package name and signing certificate fingerprint), and your IP address and other data inherent to the connection, are also sent.
     </p>
 
-    <h3>2.2 Advertising (Google AdMob)</h3>
+    <h3>2.2 Determining the Prefecture (Android's Geocoder)</h3>
+    <p>
+      To set the initial prefecture, the App passes your current location (when you allow location access in "Enter a restaurant") and the location of places imported from your Timeline as "I went there" to Android's built-in address conversion feature (Geocoder).
+      Because this feature is processed through Google Play services on your device, <strong>the location (coordinates) may be sent to Google</strong>. The App stores only the resulting prefecture.
+    </p>
+
+    <p>
+      Information sent under 2.1 and 2.2 is handled under Google's Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>).
+      Your use of Google Maps features in the App, such as the map, is subject to the Google Terms of Service (<a href="https://policies.google.com/terms" target="_blank" rel="noopener">https://policies.google.com/terms</a>) and the Google Maps/Google Earth Additional Terms of Service (<a href="https://maps.google.com/help/terms_maps.html" target="_blank" rel="noopener">https://maps.google.com/help/terms_maps.html</a>).
+    </p>
+
+    <h3>2.3 Advertising (Google AdMob)</h3>
     <p>
       To be offered for free, the App uses Google AdMob, an advertising service of Google LLC, and shows ads within lists such as the ranking and at the bottom of the My Page screen (no ads are shown on the screens for recording, rating or comparing restaurants, or on share images).
       AdMob may collect the <strong>advertising ID</strong>, device and app information, IP address, and ad impressions and clicks to deliver and measure ads and prevent fraud, and may show ads based on your interests.
@@ -318,7 +330,7 @@
     </p>
     <p>The App contains no analytics SDK or crash-reporting SDK.</p>
 
-    <h3>2.3 Paid Plan Purchases (Google Play)</h3>
+    <h3>2.4 Paid Plan Purchases (Google Play)</h3>
     <p>
       If a paid plan is offered, purchases and payments are processed through Google Play's billing system, and the Developer never receives your payment information such as credit card details. The App communicates with Google Play to check your purchase status.
     </p>
@@ -328,9 +340,9 @@
       The following features send information off your device only when you use them. The destination is limited to the app or location you choose, and the Developer never receives the content.
     </p>
     <ul>
-      <li><strong>Share images (ranking, title cards, badge cards)</strong>: an image containing restaurant names, genres and scores, and optionally the area and your nickname, is handed to the app you choose (e.g. social media) via Android's share feature. Because the area reveals location, it is off by default on title cards.</li>
-      <li><strong>Backup export</strong>: a file (ZIP) containing your records and photos is written to the location or app you choose.</li>
-      <li><strong>Open in Google Maps</strong>: opens Google Maps from a restaurant's detail screen using its place ID or shared URL.</li>
+      <li><strong>Share images (your regulars, title cards, badge cards)</strong>: an image containing restaurant names, genres and scores, and optionally your nickname, is handed to the app you choose (e.g. social media) via Android's share feature. Images of your regulars in one prefecture show the prefecture in the heading.</li>
+      <li><strong>Backup and CSV export</strong>: a file (ZIP) containing your records and photos, or a list of restaurants (CSV), is written to the location or app you choose.</li>
+      <li><strong>Open in Google Maps</strong>: opens Google Maps from a restaurant's detail screen or a Timeline candidate using its place ID or shared URL.</li>
     </ul>
     <p>Data after sharing or exporting is governed by the terms and privacy policies of the receiving app or service.</p>
 
@@ -345,9 +357,9 @@
         <tr><th>Permission</th><th>Purpose</th></tr>
       </thead>
       <tbody>
-        <tr><td>INTERNET</td><td>Restaurant search (Google Places API), showing ads, and checking purchases</td></tr>
-        <tr><td>ACCESS_COARSE_LOCATION</td><td>Suggesting nearby restaurants in "Record the restaurant I'm at" (approximate location only; requested only when you use this feature)</td></tr>
-        <tr><td>POST_NOTIFICATIONS</td><td>Showing reminders, such as prompting you to rate a restaurant you chose to rate later</td></tr>
+        <tr><td>INTERNET</td><td>Identifying shared restaurants and showing Timeline candidates on a map (Google Maps Platform), determining the prefecture, showing ads, and checking purchases</td></tr>
+        <tr><td>ACCESS_COARSE_LOCATION</td><td>In "Enter a restaurant", showing restaurants you recorded nearby and setting the initial prefecture (approximate location only; requested only when you use this feature)</td></tr>
+        <tr><td>POST_NOTIFICATIONS</td><td>Showing reminders to rate restaurants you chose to rate later, and notices before a title goes down</td></tr>
         <tr><td>RECEIVE_BOOT_COMPLETED</td><td>Keeping scheduled reminders after the device restarts</td></tr>
         <tr><td>AD_ID</td><td>Delivering ads (Google AdMob; added by the ads SDK)</td></tr>
       </tbody>
@@ -380,7 +392,7 @@
   </section>
 
   <footer>
-    Najimi
+    Najimi · <a href="terms/">利用規約 / Terms of Use</a>
   </footer>
 </main>
 </body>

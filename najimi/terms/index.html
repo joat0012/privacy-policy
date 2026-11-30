@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Najimi 利用規約 / Terms of Use</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5a5a5a;
+    --border: #e0e0e0;
+    --accent: #2a6f6f;
+    --accent-bg: #eef6f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181a;
+      --fg: #eaeaea;
+      --muted: #a8a8a8;
+      --border: #333a3d;
+      --accent: #7fd0d0;
+      --accent-bg: #1d2b2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+      "Noto Sans JP", Roboto, Arial, sans-serif;
+    line-height: 1.75;
+    margin: 0;
+    padding: 0 1.25rem 4rem;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header.page-head {
+    padding-top: 2.5rem;
+    padding-bottom: 1rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0;
+  }
+  .lang-switch {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1.25rem 0 2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1rem;
+  }
+  .lang-switch input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .lang-switch label {
+    cursor: pointer;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+    user-select: none;
+  }
+  #lang-ja:checked ~ .lang-switch label[for="lang-ja"],
+  #lang-en:checked ~ .lang-switch label[for="lang-en"] {
+    background: var(--accent-bg);
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  #content-ja, #content-en { display: none; }
+  #lang-ja:checked ~ main #content-ja { display: block; }
+  #lang-en:checked ~ main #content-en { display: block; }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 2.25rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 0.6rem;
+  }
+  h3 {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+  ul, ol {
+    padding-left: 1.4rem;
+  }
+  li {
+    margin: 0.35rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-bg);
+  }
+  a {
+    color: var(--accent);
+  }
+  .note {
+    background: var(--accent-bg);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    font-size: 0.92rem;
+    margin: 1rem 0;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<input type="radio" name="lang" id="lang-ja" checked>
+<input type="radio" name="lang" id="lang-en">
+
+<main>
+  <header class="page-head">
+    <h1>Najimi 利用規約 / Terms of Use</h1>
+    <p class="updated">制定日 / Effective: 2026-11-30</p>
+  </header>
+
+  <div class="lang-switch">
+    <label for="lang-ja">日本語</label>
+    <label for="lang-en">English</label>
+  </div>
+
+  <section id="content-ja">
+    <p>
+      この利用規約(以下「本規約」)は、開発者(GitHubアカウント: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>、以下「開発者」)が提供するアプリ「Najimi - 行きつけの店の記録帳」(以下「本アプリ」)の利用条件を定めるものです。
+      利用者は、本アプリをダウンロードまたは利用した時点で、本規約に同意したものとみなします。
+    </p>
+
+    <h2>第1条 本アプリについて</h2>
+    <ol>
+      <li>本アプリは、利用者が行った飲食店を記録し、比較によって利用者自身のランキングを作るためのアプリです。</li>
+      <li>本アプリが表示する順位・点数・称号・バッジは、利用者自身の記録と回答から計算したものであり、飲食店の客観的な評価を示すものではありません。</li>
+      <li>本アプリにはアカウント機能がなく、記録は利用者の端末内に保存されます。情報の取り扱いは「<a href="../">プライバシーポリシー</a>」に定めます。</li>
+    </ol>
+
+    <h2>第2条 Google マップの機能について</h2>
+    <ol>
+      <li>本アプリは、Google LLC が提供する Google Maps Platform のサービス(地図の表示、Googleマップから共有されたお店の特定など)を利用しています。</li>
+      <li>利用者は、本アプリの Google マップの機能を利用するにあたり、以下に同意するものとします。
+        <ul>
+          <li>Google 利用規約: <a href="https://policies.google.com/terms" target="_blank" rel="noopener">https://policies.google.com/terms</a></li>
+          <li>Google マップ/Google Earth 追加利用規約: <a href="https://maps.google.com/help/terms_maps.html" target="_blank" rel="noopener">https://maps.google.com/help/terms_maps.html</a></li>
+        </ul>
+      </li>
+      <li>Google による情報の取り扱いには、Google プライバシーポリシー(<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>)が適用されます。</li>
+      <li>Google マップの機能は Google が提供するものであり、その内容・提供の継続について開発者は保証しません。</li>
+    </ol>
+
+    <h2>第3条 利用者が入力する情報</h2>
+    <ol>
+      <li>店名・メモ・写真など、利用者が本アプリに入力・登録した情報の権利は利用者に帰属します。</li>
+      <li>利用者は、共有画像などで記録を第三者に公開する場合、他者の権利(肖像権・著作権など)やプライバシー、飲食店の名誉を侵害しないよう、自らの責任で内容を確認するものとします。</li>
+    </ol>
+
+    <h2>第4条 禁止事項</h2>
+    <p>利用者は、本アプリの利用にあたり、以下の行為をしてはなりません。</p>
+    <ol>
+      <li>法令または公序良俗に違反する行為</li>
+      <li>本アプリを通じて、Google マップのデータを大量に取得・複製・保存する行為その他 Google の利用規約に違反する行為</li>
+      <li>本アプリの逆アセンブル、改変、不正なアクセス、通常の利用を超える負荷をかける行為</li>
+      <li>他者の権利を侵害し、または他者や飲食店を誹謗中傷する目的で本アプリを利用する行為</li>
+    </ol>
+
+    <h2>第5条 有料プラン</h2>
+    <ol>
+      <li>本アプリは、一部の機能を有料の定期購読(以下「有料プラン」)として提供することがあります。有料プランの購入・更新・解約・返金は、Google Play の定めに従います。</li>
+      <li>有料プランは、解約しない限り期間ごとに自動で更新されます。解約は Google Play の「定期購読」から行ってください。アプリを削除しても解約にはなりません。</li>
+      <li>有料プランを解約しても、それまでの記録は消えません。</li>
+    </ol>
+
+    <h2>第6条 広告</h2>
+    <p>本アプリは、無料で提供するために広告を表示します。広告の内容および広告から移動した先のサービスについて、開発者は責任を負いません。</p>
+
+    <h2>第7条 データの管理</h2>
+    <ol>
+      <li>記録は利用者の端末内に保存されるため、端末の故障・紛失・アプリの削除などによりデータが失われることがあります。大切なデータは、本アプリのバックアップ機能などを利用して利用者自身で保管してください。</li>
+      <li>開発者は、データの消失について復元の義務を負いません。</li>
+    </ol>
+
+    <h2>第8条 免責</h2>
+    <ol>
+      <li>開発者は、本アプリが利用者の特定の目的に適合すること、正確であること、不具合がないこと、継続して提供されることを保証しません。</li>
+      <li>開発者は、本アプリの利用または利用できないことによって利用者に生じた損害について、開発者の故意または重大な過失による場合を除き、責任を負いません。</li>
+    </ol>
+
+    <h2>第9条 提供の変更・終了</h2>
+    <p>開発者は、利用者に事前に通知することなく、本アプリの内容を変更し、または提供を終了することがあります。</p>
+
+    <h2>第10条 本規約の変更</h2>
+    <p>開発者は、必要に応じて本規約を変更することがあります。変更後の本規約は、本ページに掲載した時点で効力を生じます。変更後に本アプリを利用した場合、利用者は変更後の本規約に同意したものとみなします。</p>
+
+    <h2>第11条 準拠法・管轄</h2>
+    <p>本規約は日本法に準拠します。本アプリに関して紛争が生じた場合は、開発者の住所地を管轄する地方裁判所を第一審の専属的合意管轄裁判所とします。</p>
+
+    <h2>お問い合わせ</h2>
+    <p><a href="mailto:od.joat+najimi@gmail.com">od.joat+najimi@gmail.com</a></p>
+  </section>
+
+  <section id="content-en">
+    <p>
+      These Terms of Use (the "Terms") set out the conditions for using the app "Najimi" (the "App") provided by the developer (GitHub account: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>, the "Developer").
+      By downloading or using the App, you agree to these Terms. If there is any discrepancy between the Japanese and English versions, the Japanese version prevails.
+    </p>
+
+    <h2>1. About the App</h2>
+    <ol>
+      <li>The App lets you record restaurants you have visited and build your own ranking by comparing them.</li>
+      <li>Ranks, scores, titles and badges shown in the App are calculated from your own records and answers and do not represent an objective evaluation of any restaurant.</li>
+      <li>The App has no accounts, and your records are stored on your device. How information is handled is described in the <a href="../">Privacy Policy</a>.</li>
+    </ol>
+
+    <h2>2. Google Maps Features</h2>
+    <ol>
+      <li>The App uses Google Maps Platform services provided by Google LLC (such as showing maps and identifying restaurants shared from Google Maps).</li>
+      <li>By using the Google Maps features of the App, you agree to be bound by:
+        <ul>
+          <li>Google Terms of Service: <a href="https://policies.google.com/terms" target="_blank" rel="noopener">https://policies.google.com/terms</a></li>
+          <li>Google Maps/Google Earth Additional Terms of Service: <a href="https://maps.google.com/help/terms_maps.html" target="_blank" rel="noopener">https://maps.google.com/help/terms_maps.html</a></li>
+        </ul>
+      </li>
+      <li>Google's handling of information is subject to the Google Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>).</li>
+      <li>Google Maps features are provided by Google, and the Developer makes no guarantee about their content or continued availability.</li>
+    </ol>
+
+    <h2>3. Information You Enter</h2>
+    <ol>
+      <li>You retain the rights to the information you enter in the App, such as restaurant names, notes and photos.</li>
+      <li>When you make your records public, for example through share images, you are responsible for making sure they do not infringe the rights (such as portrait rights or copyright) or privacy of others, or damage the reputation of any restaurant.</li>
+    </ol>
+
+    <h2>4. Prohibited Conduct</h2>
+    <p>When using the App, you must not:</p>
+    <ol>
+      <li>violate any law or public order and morals;</li>
+      <li>obtain, copy or store Google Maps data in bulk through the App, or otherwise violate Google's terms;</li>
+      <li>disassemble or modify the App, access it without authorization, or place an excessive load on it beyond normal use;</li>
+      <li>use the App to infringe the rights of others, or to defame other people or restaurants.</li>
+    </ol>
+
+    <h2>5. Paid Plan</h2>
+    <ol>
+      <li>Some features of the App may be offered as a paid subscription (the "Paid Plan"). Purchases, renewals, cancellations and refunds of the Paid Plan are governed by Google Play's policies.</li>
+      <li>The Paid Plan renews automatically each period unless canceled. Cancel it from "Subscriptions" in Google Play. Uninstalling the App does not cancel it.</li>
+      <li>Canceling the Paid Plan does not delete your records.</li>
+    </ol>
+
+    <h2>6. Advertising</h2>
+    <p>The App shows ads so that it can be offered for free. The Developer is not responsible for the content of ads or for services reached through them.</p>
+
+    <h2>7. Managing Your Data</h2>
+    <ol>
+      <li>Because your records are stored on your device, they may be lost if the device fails or is lost, or if the App is deleted. Please keep important data yourself, for example by using the App's backup feature.</li>
+      <li>The Developer has no obligation to restore lost data.</li>
+    </ol>
+
+    <h2>8. Disclaimer</h2>
+    <ol>
+      <li>The Developer does not guarantee that the App fits any particular purpose, is accurate or free of defects, or will continue to be provided.</li>
+      <li>Except in cases of willful misconduct or gross negligence by the Developer, the Developer is not liable for any damage arising from the use of, or inability to use, the App.</li>
+    </ol>
+
+    <h2>9. Changes to and Termination of the App</h2>
+    <p>The Developer may change the App or stop providing it without prior notice.</p>
+
+    <h2>10. Changes to These Terms</h2>
+    <p>The Developer may change these Terms as needed. Changes take effect once posted on this page. By continuing to use the App after a change, you agree to the revised Terms.</p>
+
+    <h2>11. Governing Law and Jurisdiction</h2>
+    <p>These Terms are governed by the laws of Japan. Any dispute relating to the App shall be subject to the exclusive jurisdiction of the district court having jurisdiction over the Developer's address as the court of first instance.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:od.joat+najimi@gmail.com">od.joat+najimi@gmail.com</a></p>
+  </section>
+
+  <footer>
+    Najimi · <a href="../">プライバシーポリシー / Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
