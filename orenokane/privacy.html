@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>俺の金どこいった？ プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5a5a5a;
+    --border: #e0e0e0;
+    --accent: #2a6f6f;
+    --accent-bg: #eef6f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181a;
+      --fg: #eaeaea;
+      --muted: #a8a8a8;
+      --border: #333a3d;
+      --accent: #7fd0d0;
+      --accent-bg: #1d2b2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+      "Noto Sans JP", Roboto, Arial, sans-serif;
+    line-height: 1.75;
+    margin: 0;
+    padding: 0 1.25rem 4rem;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  header.page-head {
+    padding-top: 2.5rem;
+    padding-bottom: 1rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0;
+  }
+  .lang-switch {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1.25rem 0 2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1rem;
+  }
+  .lang-switch input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .lang-switch label {
+    cursor: pointer;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+    user-select: none;
+  }
+  #lang-ja:checked ~ .lang-switch label[for="lang-ja"],
+  #lang-en:checked ~ .lang-switch label[for="lang-en"] {
+    background: var(--accent-bg);
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  #content-ja, #content-en { display: none; }
+  #lang-ja:checked ~ main #content-ja { display: block; }
+  #lang-en:checked ~ main #content-en { display: block; }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 2.25rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 0.6rem;
+  }
+  h3 {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+  ul, ol {
+    padding-left: 1.4rem;
+  }
+  li {
+    margin: 0.35rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-bg);
+  }
+  a {
+    color: var(--accent);
+  }
+  .note {
+    background: var(--accent-bg);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    font-size: 0.92rem;
+    margin: 1rem 0;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<input type="radio" name="lang" id="lang-ja" checked>
+<input type="radio" name="lang" id="lang-en">
+
+<main>
+  <header class="page-head">
+    <h1>俺の金どこいった？ プライバシーポリシー / Privacy Policy</h1>
+    <p class="updated">最終更新日 / Last updated: 2026-12-12</p>
+  </header>
+
+  <div class="lang-switch">
+    <label for="lang-ja">日本語</label>
+    <label for="lang-en">English</label>
+  </div>
+
+  <section id="content-ja">
+    <p>
+      本ページは、Android アプリ「俺の金どこいった？」(以下「本アプリ」)における利用者情報の取り扱いについて説明するものです。
+      本アプリは、開発者(GitHubアカウント: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>、以下「開発者」)が個人で開発・提供しています。
+      本アプリの利用条件は「<a href="terms.html">利用規約</a>」をご覧ください。
+    </p>
+
+    <h2>1. 入力した情報(端末内にのみ保存)</h2>
+    <p>
+      本アプリは、年収や家族構成などから、税金・社会保険料・買い物に含まれる税金の額を概算して表示するアプリです。
+      アカウント登録・ログイン機能はなく、開発者はサーバーを運営していません。利用者が入力した以下の情報は、<strong>利用者の端末内にのみ保存</strong>され、開発者や第三者へ送信されることはありません。開発者は入力した内容を見ることができません。
+    </p>
+    <ul>
+      <li><strong>働き方と収入</strong>:働き方(会社員・パート・自営業など)、年収、売上と経費</li>
+      <li><strong>属性</strong>:年齢の区分、都道府県、家族構成</li>
+      <li><strong>暮らしの設定</strong>:買い物の額など、見えない税金の計算に使う値</li>
+      <li><strong>アプリの設定</strong>:同意の状態、起動時の注意の表示など</li>
+    </ul>
+    <p>
+      入力した情報を、ログ・クラッシュレポート・広告のリクエストに含めることはありません。
+      本アプリは、氏名・メールアドレス・電話番号・住所など、利用者を直接特定する情報を取得しません。
+    </p>
+
+    <h2>2. 広告(Google AdMob)</h2>
+    <p>
+      本アプリは、無料で提供するために Google LLC の広告配信サービス「Google AdMob」を利用し、画面下部にバナー広告を表示します(同意画面・注意画面・入力の画面・共有画像とそれを作る画面には広告を表示しません)。
+      AdMob は、広告の配信・効果測定・不正防止のために、<strong>広告ID</strong>、端末やアプリの情報、IPアドレス(およびそこから推定されるおおよその位置)、広告の表示・タップの状況などを取得し、利用者の興味に応じた広告を表示することがあります。
+    </p>
+    <div class="note">
+      本アプリから AdMob へ、入力した年収・都道府県・家族構成などの情報を渡すことはありません。広告のリクエストには入力値を含めていません。
+    </div>
+    <p>
+      Google による情報の取り扱いについては、Google のプライバシーポリシー(<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">https://policies.google.com/privacy</a>)および「<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。
+      広告IDは、Androidの「設定」→「プライバシー」→「広告」(端末により表記が異なります)から削除またはリセットでき、興味に基づく広告を受け取らないようにすることができます。
+      法令により同意が必要な地域では、Google の同意管理ツール(User Messaging Platform)で同意を確認し、その場合はアプリの設定画面から同意の内容を変更できます。
+    </p>
+    <p>本アプリは、アクセス解析(アナリティクス)SDK・クラッシュレポートSDKを組み込んでいません。</p>
+
+    <h2>3. 利用者の操作による共有・保存</h2>
+    <p>
+      結果を「画像にして共有」で作った画像は、利用者が操作したときにだけ、端末の写真(ギャラリー)へ保存するか、Androidの共有機能で利用者が選んだアプリ(SNS等)へ渡します。開発者がその画像を受け取ることはありません。
+    </p>
+    <ul>
+      <li>画像には<strong>年収の実額・都道府県・家族構成は載りません</strong>。年収は「◯◯万円台」の幅で載せるか、載せないかを選べます。働き方と、税金・社会保険料の概算額は載ります。</li>
+      <li>共有するときは、ハッシュタグとストアのURLを含む短い文章を添えます。</li>
+    </ul>
+    <p>共有・保存後の画像の取り扱いは、共有先のアプリやサービスの規約・プライバシーポリシーに従います。</p>
+
+    <h3>外部のページ</h3>
+    <p>
+      「計算の前提と出典」や利用規約などのリンクは、端末のブラウザで各ページを開きます。開いた先での情報の取り扱いは、各サイトの方針に従います。
+    </p>
+
+    <h3>Androidの自動バックアップ</h3>
+    <p>
+      端末の設定で Android のバックアップが有効な場合、入力した情報と設定が利用者の Google アカウントにバックアップされることがあります。これは Google が提供する Android の機能であり、開発者がその内容を見ることはできません。
+    </p>
+
+    <h2>4. 利用するAndroid権限</h2>
+    <table>
+      <thead>
+        <tr><th>権限</th><th>用途</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>INTERNET / ACCESS_NETWORK_STATE</td><td>広告(Google AdMob)の表示(広告SDKが利用します)</td></tr>
+        <tr><td>AD_ID</td><td>広告(Google AdMob)の配信のため(広告SDKが追加します)</td></tr>
+        <tr><td>WRITE_EXTERNAL_STORAGE</td><td>共有画像を写真(ギャラリー)へ保存するため(Android 10 未満の端末のみ)</td></tr>
+      </tbody>
+    </table>
+    <p>位置情報・連絡先・カメラなどの権限は使いません。都道府県は利用者が選んだものだけを使い、位置情報から推定することはありません。</p>
+
+    <h2>5. データの削除</h2>
+    <p>
+      アプリの設定の「入力をすべて消して最初からやり直す」で、端末に保存した入力と設定をすべて削除できます。本アプリをアンインストールしても、端末内のデータはすべて削除されます(Androidの自動バックアップにより Google アカウント内に複製が残る場合を除きます。これは端末の設定や Google アカウントの管理画面から削除できます)。
+      保存・共有した画像は、写真アプリや共有先から利用者自身で削除してください。
+    </p>
+
+    <h2>6. 子供のプライバシーについて</h2>
+    <p>本アプリは子供を主な対象としたアプリではなく、子供を対象に個人情報を意図的に収集することはありません。</p>
+
+    <h2>7. 本ポリシーの変更</h2>
+    <p>
+      本ポリシーの内容は、法令の変更やアプリの機能追加等に伴い、予告なく変更されることがあります。変更後の内容は本ページに掲載した時点で効力を生じるものとします。重要な変更がある場合は、本ページ上部の「最終更新日」を更新し、アプリ内の同意画面をもう一度表示します。
+    </p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>
+      本アプリおよび本ポリシーに関するお問い合わせは、以下のメールアドレスまでお願いいたします。
+    </p>
+    <p>
+      <a href="mailto:od.joat+orenokane@gmail.com">od.joat+orenokane@gmail.com</a>
+    </p>
+  </section>
+
+  <section id="content-en">
+    <p>
+      This page explains how the Android app "Ore no Kane Doko Itta?" (俺の金どこいった？, the "App") handles user data.
+      The App is developed and provided by an individual developer (GitHub account: <a href="https://github.com/joat0012" target="_blank" rel="noopener">joat0012</a>, the "Developer").
+      For the conditions of use, see the <a href="terms.html">Terms of Use</a>.
+    </p>
+
+    <h2>1. Information You Enter (Stored Only on Your Device)</h2>
+    <p>
+      The App estimates how much you pay in taxes, social insurance premiums, and taxes included in your purchases, based on your income, family, and similar inputs.
+      It has no account or sign-in, and the Developer runs no server. The following information you enter is stored <strong>only on your device</strong> and is never sent to the Developer or any third party. The Developer cannot see what you enter.
+    </p>
+    <ul>
+      <li><strong>Work and income</strong>: type of work (employee, part-time, self-employed, etc.), annual income, sales and expenses</li>
+      <li><strong>Profile</strong>: age group, prefecture, family composition</li>
+      <li><strong>Living settings</strong>: values such as spending amounts used to estimate indirect taxes</li>
+      <li><strong>App settings</strong>: consent status, whether to show the notice at startup, etc.</li>
+    </ul>
+    <p>
+      The information you enter is never included in logs, crash reports, or ad requests.
+      The App does not collect information that directly identifies you, such as your name, email address, phone number, or address.
+    </p>
+
+    <h2>2. Advertising (Google AdMob)</h2>
+    <p>
+      To be offered for free, the App uses Google AdMob, an advertising service of Google LLC, and shows a banner ad at the bottom of the screen (no ads are shown on the consent screen, notice screen, input screens, or on share images and the screen that creates them).
+      AdMob may collect the <strong>advertising ID</strong>, device and app information, IP address (and approximate location estimated from it), and ad impressions and clicks to deliver and measure ads and prevent fraud, and may show ads based on your interests.
+    </p>
+    <div class="note">
+      The App never passes your income, prefecture, family composition, or any other information you enter to AdMob. Ad requests contain none of your inputs.
+    </div>
+    <p>
+      For how Google handles this information, see the Google Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>) and "<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>".
+      You can delete or reset your advertising ID, and opt out of interest-based ads, from Android Settings → Privacy → Ads (the wording may vary by device).
+      In regions where consent is required by law, the App asks for consent through Google's User Messaging Platform, and you can change your choice from the App's settings screen.
+    </p>
+    <p>The App does not include any analytics SDK or crash-reporting SDK.</p>
+
+    <h2>3. Sharing and Saving by You</h2>
+    <p>
+      An image created with "Share as image" is saved to your device's photos (gallery), or passed through Android's share feature to the app you choose (e.g. social media), only when you do so. The Developer never receives the image.
+    </p>
+    <ul>
+      <li>The image <strong>never shows your exact income, prefecture, or family composition</strong>. You can choose to show your income as a range (e.g. "6 million yen range") or not at all. Your type of work and the estimated amounts of taxes and social insurance premiums are shown.</li>
+      <li>When sharing, a short text with a hashtag and the store URL is attached.</li>
+    </ul>
+    <p>Once shared or saved, the image is handled according to the terms and privacy policy of the app or service you shared it with.</p>
+
+    <h3>External Pages</h3>
+    <p>
+      Links such as "Calculation assumptions and sources" and the Terms of Use open in your device's browser. Information on those pages is handled according to each site's own policy.
+    </p>
+
+    <h3>Android Auto Backup</h3>
+    <p>
+      If Android backup is turned on in your device settings, the information you entered and your settings may be backed up to your Google account. This is an Android feature provided by Google, and the Developer cannot see its contents.
+    </p>
+
+    <h2>4. Android Permissions Used</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>INTERNET / ACCESS_NETWORK_STATE</td><td>Showing ads (used by the Google AdMob SDK)</td></tr>
+        <tr><td>AD_ID</td><td>Delivering ads (Google AdMob; added by the ads SDK)</td></tr>
+        <tr><td>WRITE_EXTERNAL_STORAGE</td><td>Saving share images to your photos (gallery); only on devices older than Android 10</td></tr>
+      </tbody>
+    </table>
+    <p>The App does not use location, contacts, camera, or similar permissions. Your prefecture is only what you select; it is never inferred from your location.</p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      "Erase all input and start over" in the App's settings deletes all input and settings stored on your device. Uninstalling the App also removes all data stored on the device (except for any copy that may remain in your Google account through Android Auto Backup, which you can delete from your device settings or your Google account).
+      Images you have saved or shared must be deleted by you from your photos app or the place you shared them to.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App is not directed at children and does not knowingly collect personal information from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      This policy may be updated from time to time to reflect changes in law or in the App's functionality, without prior notice. Changes take effect once posted on this page. For significant changes, the "Last updated" date at the top of this page will be revised and the consent screen in the App will be shown again.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      For questions about the App or this policy, please contact us at the email address below.
+    </p>
+    <p>
+      <a href="mailto:od.joat+orenokane@gmail.com">od.joat+orenokane@gmail.com</a>
+    </p>
+  </section>
+
+  <footer>
+    俺の金どこいった？ · <a href="terms.html">利用規約 / Terms of Use</a>
+  </footer>
+</main>
+</body>
+</html>
